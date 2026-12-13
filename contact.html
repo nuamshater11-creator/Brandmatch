@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | BrandMatch</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <a class="logo" href="index.html">BrandMatch</a>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="features.html">Features</a>
+            <a href="influencers.html">Influencers</a>
+            <a class="active" href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Get Started</h1>
+        <form id="signup">
+            <label for="name">Name</label>
+            <input id="name" type="text" required>
+            <label for="email">Email</label>
+            <input id="email" type="email" required>
+            <label for="type">I am a</label>
+            <select id="type">
+                <option>Business</option>
+                <option>Influencer</option>
+            </select>
+            <label for="message">Message</label>
+            <textarea id="message" rows="4"></textarea>
+            <button type="submit">Send</button>
+            <p id="done" role="status"></p>
+        </form>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 BrandMatch</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
